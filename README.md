@@ -1,25 +1,6 @@
-# hand gesture mouse control
+# computer vision version of Fruit Ninja
 
-A real-time hand tracking application that lets you control your computer mouse using hand gestures. Move your cursor with your index finger and click by pinching your thumb and index finger together.
-
-## feats
-
-### hand-tracking
-- Real-time hand detection and 21-point landmark tracking
-- Support for tracking up to 2 hands simultaneously
-- Visual skeletal overlay on detected hands
-- Smooth, low-latency performance
-
-### gesture controls
-- **Cursor Movement**: Your index finger position controls the mouse cursor
-- **Click Action**: Pinch your thumb and index finger together to click
-- **Smart Smoothing**: Prevents jittery cursor movements
-- **Mirror Mode**: Natural mirrored display for intuitive interaction
-
-### feedback
-- Live hand skeleton visualization
-- On-screen pinch detection indicator
-- Console logging for click events
+this is a webcam version of Fruit Ninja. move landmark 8 (your index finger) to slice the fruits. to pause / play, bring landmarks 4 and 8 together (in essence, pinch your thumb and index together).
 
 ## requirements
 - Python 3.8+
